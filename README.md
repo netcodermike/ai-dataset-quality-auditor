@@ -8,6 +8,7 @@ Audit JSONL datasets for malformed rows, duplicate prompts, split leakage, and p
 
 - JSONL schema and malformed-row checks
 - Normalized duplicates and split leakage
+- Per-kind finding totals for comparing audit runs
 - Redacted possible-email findings
 
 ## Requirements

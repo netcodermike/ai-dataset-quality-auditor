@@ -2,7 +2,7 @@
 
 ## Quick start
 
-Input JSONL needs string `prompt` and `completion` fields and an optional `split`. Findings include line numbers and redact matched email values.
+Input JSONL needs string `prompt` and `completion` fields and an optional string `split`. Empty and missing split names are treated as unspecified. The auditor reads the file one line at a time. Output includes counts by finding kind and line references with matched email values redacted. A prompt repeated within one split and also seen in another produces both findings.
 
 ## Supported workflow
 
